@@ -1,2 +1,12 @@
-# Docs
-[Goals and Outline](https://github.com/EricApgar/mouse-droid/wiki/Goals-and-Outline)
+# Modules
+[Text to Speech]()  
+[Speech to Text]()  
+[Facial Recognition]()  
+[SLAM]()  
+[Navigation]()  
+[Graph Network]()  
+[LLM Interaction]()  
+[Power Management]()  
+[Hardware]()  
+[Manual Control]()  
+[]()  
