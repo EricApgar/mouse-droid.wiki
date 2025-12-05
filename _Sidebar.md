@@ -8,5 +8,5 @@
 [LLM Interaction]()  
 [Power Management]()  
 [Hardware]()  
-[Manual Control]()  
+[Manual Control](https://github.com/EricApgar/mouse-droid/wiki/Manual-Control)  
 []()  
