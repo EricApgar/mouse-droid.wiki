@@ -4,3 +4,7 @@ I need to develop an application that anyone could run on their computer that al
 
 ## Hello World
 The HW for this module is to have a Raspberry Pi flash an LED at some adjustable rate. Create a GUI that allows you to discover and then connect to the Pi to control the rate at which the LED flashes. The connection and control should NOT come from controlling the Pi by logging into it like a normal remote connection and adjusting the rate. It should be more like the Pi runs an internal application that exposes itself to the connected WiFi network, and then allows someone to "connect" to it running their own application. You're not logging into the computer and getting full control - the computer is temporarily allowing you to control a specific set of functions. 
+
+There should be 2 applications for this:  
+1. The RPi application which connects to the WiFi and allows a successful external connection to control the flashing rate.
+2. The External application which can connect to an RPi on the network and can control the LED flash rate.
