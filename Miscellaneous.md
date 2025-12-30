@@ -1,6 +1,12 @@
 Miscellaneous.
 
 # Running Multiple Applications Simultaneously.
+Eventually, there are going to be a dozen different applications that need to run simultaneously.  
+For example:
+* The speech-to-text module needs to be running all the time to understand when someone is talking to it.
+* As the droid is moving around and navigating from A to B, some part of it needs to be handling the motor control while it's simultaneously tracking its location and making decisions on where to move next while also simultaneously processing camera input to make decisions. 
+
+This is a lot of somewhat independent tasks that need to operate in alongside and with each other. Most projects I've developed have had a fairly linear execution - you might check status from several inputs and make decisions but they aren't running two completely semi-independent processes that  
 
 # Distributed Control.
 The Thor is great at high computation tasks, like running an LLM. But it's not designed for a lot of direct control over outputs in the same way that a Raspberry Pi is (with a GPIO 40 pin interface). So if you want to something simple like flash an LED or run some motors, it's not a simple thing to "connect" the Thor to the LED or motors and control them. 
