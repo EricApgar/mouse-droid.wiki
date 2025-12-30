@@ -14,7 +14,7 @@
 []()  
 
 ## Other Topics
-[]()  
+[Miscellaneous](https://github.com/EricApgar/mouse-droid/wiki/Miscellaneous)  
 []()  
 
 ## NVIDIA Jetson Thor Notes
