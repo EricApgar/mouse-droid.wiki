@@ -4,7 +4,7 @@ I need to develop an application that anyone could run on their computer that al
 
 ## Repos
 [User Application](https://github.com/EricApgar/user-application)  
-[Droid Application](https://github.com/EricApgar/user-application)  
+[Droid Application](https://github.com/EricApgar/droid-application)  
 
 ## Hello World
 The HW for this module is to have the Thor flash a virtual LED at some adjustable rate. Create a GUI that allows you to discover and then connect to the Thor to control the rate at which the LED flashes. The connection and control should NOT come from controlling the Thor by logging into it like a normal remote connection and adjusting the rate. It should be more like the Thor runs an internal application that exposes itself to the connected WiFi network, and then allows someone to "connect" to it running their own application. You're not logging into the computer and getting full control - the computer is temporarily allowing you to control a specific set of functions. 
