@@ -1,6 +1,6 @@
 [Home](https://github.com/EricApgar/mouse-droid/wiki)  
 
-# Modules
+## Modules
 [Text to Speech]()  
 [Speech to Text]()  
 [Facial Recognition]()  
@@ -13,5 +13,9 @@
 [Manual Control](https://github.com/EricApgar/mouse-droid/wiki/Manual-Control)  
 []()  
 
-# NVIDIA Jetson Thor Notes
+## Other Topics
+[]()  
+[]()  
+
+## NVIDIA Jetson Thor Notes
 [Thor Notes](https://github.com/EricApgar/mouse-droid/wiki/Working-with-the-NVIDIA-Jetson-Thor)  
