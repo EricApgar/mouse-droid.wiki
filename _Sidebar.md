@@ -18,4 +18,4 @@
 []()  
 
 ## NVIDIA Jetson Thor Notes
-[Thor Notes](https://github.com/EricApgar/mouse-droid/wiki/Thor:-General-Workability)  
+[General Workability](https://github.com/EricApgar/mouse-droid/wiki/Thor:-General-Workability)  
