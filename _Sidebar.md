@@ -10,3 +10,6 @@
 [Hardware]()  
 [Manual Control](https://github.com/EricApgar/mouse-droid/wiki/Manual-Control)  
 []()  
+
+# NVIDIA Jetson Thor Notes
+[]()  
