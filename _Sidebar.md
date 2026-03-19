@@ -15,6 +15,7 @@
 
 ## Other Topics
 [Miscellaneous](https://github.com/EricApgar/mouse-droid/wiki/Miscellaneous)  
+[Build Order](https://github.com/EricApgar/mouse-droid/wiki/Build-Order)  
 []()  
 
 ## NVIDIA Jetson Thor Notes
