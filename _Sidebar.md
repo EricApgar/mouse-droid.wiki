@@ -5,7 +5,7 @@
 [Speech to Text]()  
 [Facial Recognition]()  
 [SLAM]()  
-[Navigation]()  
+[Navigation](https://github.com/EricApgar/mouse-droid/wiki/Navigation)  
 [Graph Network]()  
 [LLM Interaction]()  
 [Power Management]()  
